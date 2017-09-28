@@ -1,10 +1,10 @@
 # BethelKS Custom Theme Information
 
-The theme for Bethel College is completely custom, it has no parent themes that it relies on.
+The theme for Bethel College is completely custom, it has no parent themes that it relies on. For a complete guide on Drupal 8 themeing please visit https://www.drupal.org/docs/8/theming
 
 ### Theme Structure
 
-The theme folder is located at public_html/themes/custom/
+The theme folder is located at public_html/themes/custom/. For a complete guide on the folder structure of any typical Drupal 8 theme please visit https://www.drupal.org/docs/8/theming-drupal-8/drupal-8-theme-folder-structure
 
 - bethelks
     - bootstrap
@@ -39,6 +39,7 @@ The theme folder is located at public_html/themes/custom/
         - Various files used by Owl Carousel
     - templates
         - Various files and folders used by the Twig templating language to build pages
+    - Various configuration and assets used by the theme
 
 ### Theme .YML (YAML) Files
 
