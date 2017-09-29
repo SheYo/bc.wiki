@@ -1,5 +1,3 @@
-# BethelKS Custom Theme Information
-
 The theme for Bethel College is completely custom, it has no parent themes that it relies on. For a complete guide on Drupal 8 themeing please visit https://www.drupal.org/docs/8/theming
 
 ### Theme Structure
