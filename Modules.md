@@ -18,6 +18,8 @@
 - [Views Reference](https://www.drupal.org/project/viewsreference)
 - [Webform](https://www.drupal.org/project/webform)
 
+**Warning**: When updating modules ensure they will work with the current core version you are running before actually updating.
+
 ### Custom Modules
 
 - BethelKS Facilities
