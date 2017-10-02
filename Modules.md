@@ -26,3 +26,5 @@
     - This module is used in to construct an interactive campus map for the various buildings and locations found on campus.
 - BethelKS Staff
     - This module is used to create, read, update, and destroy staff members used to create a directory on the website.
+
+**Warning**: When installing and uninstalling modules make sure to clear the cache afterwards (/admin/config/development/performance). Sometimes modules can mess with the way the site gets rendered and for some reason they can unlink vital libraries until the cache gets cleared.
