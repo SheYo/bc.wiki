@@ -5,17 +5,21 @@ The theme for Bethel College is completely custom, it has no parent themes that 
 The theme folder is located at public_html/themes/custom/. For a complete guide on the folder structure of any typical Drupal 8 theme please visit https://www.drupal.org/docs/8/theming-drupal-8/drupal-8-theme-folder-structure
 
 - bethelks
+
     - bootstrap
         - css
             - CSS files used by Bootstrap
         - js
             - JS files used by Bootstrap
+
     - config
         - install
             - bethelks.settings.yml
+
     - css
         - global.css
         - select-arrow.jpg
+ 
     - font-awesome
         - css
             - CSS files used by Font Awesome
@@ -31,13 +35,17 @@ The theme folder is located at public_html/themes/custom/. For a complete guide 
         - isotope.min.js
         - parallax
             - Various files used by the Parallax JS library
+
     - owlCarousel
         - assets
             - Various CSS and Image Files used by Owl Carousel
         - Various files used by Owl Carousel
+
     - templates
         - Various files and folders used by the Twig templating language to build pages
+
     - Various configuration and assets used by the theme
+
 
 ### Theme .YML (YAML) Files
 
