@@ -47,6 +47,7 @@ The theme folder is located at public_html/themes/custom/. For a complete guide 
     - Various configuration and assets used by the theme
 
 
+
 ### Theme .YML (YAML) Files
 
 For the official YAML documentation, please visit: http://www.yaml.org/spec/1.2/spec.html
